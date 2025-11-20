@@ -39,4 +39,4 @@ A mobile Android application for task management, built with **Java** and **XML*
 
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/YourUsername/todo-android-app.git
+   git clone https://github.com/mewHacks/todo-android-app.git
