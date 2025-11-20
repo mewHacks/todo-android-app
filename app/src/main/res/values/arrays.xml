@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="category_array">
+        <item>Urgent</item>
+        <item>Important</item>
+        <item>General</item>
+        <item>KIV</item>
+    </string-array>
+
+    <string-array name="status_array">
+        <item>Pending</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+    </string-array>
+
+</resources>

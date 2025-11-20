@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Top tool bar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolBar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/teal_base"
+        android:elevation="4dp"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Chip for clear filter/sort -->
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chipClear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolBar"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:text="Filter/Sort"
+        android:visibility="gone"
+        app:closeIconEnabled="true"
+        app:closeIconTint="@color/white"
+        app:chipBackgroundColor="@color/teal_light" />
+
+    <!-- List view control to display a list of tasks-->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/chipClear"
+        android:layout_above="@id/btnAdd"
+        android:layout_marginTop="8dp" />
+
+    <!-- Empty state layout -->
+    <LinearLayout
+        android:id="@+id/emptyStateLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <!-- Image to show screen is empty -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/iv_empty" />
+
+        <!-- Some text to show screen is empty -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No tasks yet!"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/poppins"/>
+
+        <!-- Prompt user to enter note -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap '+' to add your first task"
+            android:textColor="@color/grey_base"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/poppins"/>
+    </LinearLayout>
+
+    <!-- Add note button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"
+        android:drawableStart="@drawable/ic_add_white"
+        android:drawablePadding="8dp"
+        android:text="Add"
+        android:textColor="@color/white"
+        android:fontFamily="@font/poppins"
+        android:textAllCaps="false"
+        android:background="@drawable/btn_bg"
+        android:elevation="10dp"
+        android:paddingStart="24dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="12dp"
+        android:gravity="center_vertical|center_horizontal"
+        android:includeFontPadding="false"/>
+
+</RelativeLayout>
+
+

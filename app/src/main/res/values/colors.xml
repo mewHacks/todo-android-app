@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Base colors -->
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Categories (Warm) -->
+    <color name="red_morandi">#B24C4C</color>        <!-- Urgent -->
+    <color name="pink_morandi">#D28E9C</color>       <!-- Important -->
+    <color name="orange_morandi">#D28A4E</color>     <!-- General -->
+    <color name="purple_morandi">#9B6CA6</color>     <!-- KIV -->
+
+    <!-- Statuses (Cool) -->
+    <color name="teal_morandi">#4E8374</color>       <!-- Pending -->
+    <color name="blue_morandi">#4F6FA3</color>       <!-- In Progress -->
+    <color name="green_morandi">#5E8B5E</color>      <!-- Completed -->
+
+    <!-- Teal -->
+    <color name="teal_light">#80CBC4</color>
+    <color name="teal_base">#009688</color>
+    <color name="teal_dark">#00796B</color>
+
+    <!-- Red -->
+    <color name="red_dark">#D32F2F</color>
+
+    <!-- Grey -->
+    <color name="grey_light">#E0E0E0</color>
+    <color name="grey_base">#9E9E9E</color>
+    <color name="grey_dark">#424242</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+</resources>
