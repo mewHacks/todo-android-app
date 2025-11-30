@@ -27,8 +27,6 @@ A mobile Android application for task management, built with **Java** and **XML*
 
 ## Screenshots
 
-*(Optional: Add your screenshots to a `screenshots` folder in your repo)*
-
 ![Home Screen](screenshots/home.png)  
 ![Add Task](screenshots/add_task.png)  
 ![Task List with Tags](screenshots/task_list.png)  
